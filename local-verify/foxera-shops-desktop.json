@@ -551,7 +551,7 @@
       "rating": null,
       "reviews": null,
       "listings": null,
-      "status_confirmed": false,
+      "status_confirmed": true,
       "evidence": "botwall marker: captcha"
     },
     {

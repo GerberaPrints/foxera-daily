@@ -747,10 +747,8 @@
       "rating": null,
       "reviews": null,
       "listings": null,
-      "prev_status": "rate_limited",
-      "prev_checked": "2026-10-31",
-      "status_confirmed": false,
-      "verified_at": "2026-11-10"
+      "status_confirmed": true,
+      "verified_at": "2026-12-02"
     },
     {
       "code": "E194",
