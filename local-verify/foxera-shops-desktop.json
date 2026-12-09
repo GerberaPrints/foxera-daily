@@ -1706,7 +1706,7 @@
       "rating": 5.0,
       "reviews": 1,
       "listings": null,
-      "status_confirmed": false,
+      "status_confirmed": true,
       "evidence": "cau trang thai nguyen van"
     },
     {
