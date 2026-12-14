@@ -5,10 +5,10 @@
   "provenance": "live_local_browser",
   "counts": {
     "active": 44,
-    "not_selling": 77,
+    "not_selling": 78,
     "on_break": 0,
     "not_found": 0,
-    "blocked": 8,
+    "blocked": 7,
     "unknown": 0
   },
   "quality": {
@@ -146,7 +146,7 @@
       "reviews": 1,
       "listings": null,
       "status_confirmed": true,
-      "verified_at": "2026-12-13"
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E120",
@@ -692,7 +692,7 @@
       "reviews": 2,
       "listings": null,
       "status_confirmed": true,
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E189",
@@ -740,15 +740,17 @@
       "code": "E193",
       "shop": "HoanElly",
       "url": "https://www.etsy.com/shop/HoanElly",
-      "status": "blocked",
-      "evidence": "botwall marker: captcha",
-      "http_status": 200,
+      "status": "rate_limited",
+      "evidence": "http 429 - Etsy siet toc do",
+      "http_status": 429,
       "sales": null,
       "rating": null,
       "reviews": null,
       "listings": null,
-      "status_confirmed": true,
-      "verified_at": "2026-12-13"
+      "prev_status": "blocked",
+      "prev_checked": "2026-12-13",
+      "status_confirmed": false,
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E194",
@@ -2022,10 +2024,8 @@
       "rating": null,
       "reviews": null,
       "listings": null,
-      "prev_status": "not_selling",
-      "prev_checked": "2026-10-31",
-      "status_confirmed": false,
-      "verified_at": "2026-11-10"
+      "status_confirmed": true,
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E56",
@@ -2071,7 +2071,7 @@
       "reviews": 1,
       "listings": null,
       "status_confirmed": true,
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E66",
@@ -2202,15 +2202,18 @@
       "code": "E80",
       "shop": "TORVEXA",
       "url": "https://www.etsy.com/shop/TORVEXA",
-      "status": "rate_limited",
-      "evidence": "http 429 - Etsy siet toc do",
-      "http_status": 429,
-      "sales": null,
+      "status": "not_selling",
+      "evidence": "cau trang thai nguyen van",
+      "quote": "TORVEXA is currently not selling on Etsy",
+      "http_status": 200,
+      "sales": 2,
       "rating": null,
       "reviews": null,
       "listings": null,
-      "status_confirmed": true,
-      "verified_at": "2026-11-10"
+      "prev_status": "rate_limited",
+      "prev_checked": "2026-11-10",
+      "status_confirmed": false,
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E81",
@@ -2225,7 +2228,7 @@
       "reviews": 1,
       "listings": null,
       "status_confirmed": true,
-      "verified_at": "2026-12-13"
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E82",
@@ -2279,7 +2282,7 @@
       "reviews": 1,
       "listings": null,
       "status_confirmed": true,
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E92",
@@ -2294,7 +2297,7 @@
       "reviews": null,
       "listings": null,
       "status_confirmed": true,
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-14"
     },
     {
       "code": "E93",
@@ -2309,7 +2312,7 @@
       "reviews": null,
       "listings": null,
       "status_confirmed": true,
-      "verified_at": "2026-11-10"
+      "verified_at": "2026-12-14"
     }
   ]
 }
